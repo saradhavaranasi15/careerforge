@@ -1,0 +1,6 @@
+{
+  "name": "CareerForge",
+  "description": "AI-powered career companion and engineering portfolio platform for students and developers, featuring interactive practice, job matching, readiness analytics, and AI coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
